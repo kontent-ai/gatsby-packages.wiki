@@ -3,7 +3,7 @@ Welcome to the gatsby-source-kentico-cloud wiki!
 ## Table of Contents
 
 * **Articles:**
-  * [How to publish new vesrsion of the source plugin](How-to-set-up-delivery-client-initialization-as-a-HOC)
+  * [How to publish new vesrsion of the source plugin](How-to-publish-new-version-of-the-source-plugin)
 
 ## Blog
 * [Kentico Cloud blog](https://kenticocloud.com/blog)
