@@ -5,7 +5,7 @@ To publish the new version of gatsby-source-kentico-cloud npm package follow the
     * Follow the [Semantic versioning system](https://semver.org).
     * See [travis guide](https://docs.travis-ci.com/user/deployment/npm/) for further npm deployment configuration
 2. Create a pull request with the change
-    * If you need to add new packages to the npm bundle - list them in [.npmignore](https://github.com/Kentico/gatsby-source-kentico-cloud/blob/master/.npmignore) file (with `!` prefix)
+    * If you need to add new files to the npm bundle - list them in [.npmignore](https://github.com/Kentico/gatsby-source-kentico-cloud/blob/master/.npmignore) file (with `!` prefix) and also to the [.gitignore](https://github.com/Kentico/gatsby-source-kentico-cloud/blob/master/.gitignore)
 3. After the pull request is merged to the `master` branch, [Create a new release](https://github.com/Kentico/gatsby-source-kentico-cloud/releases/new)
     * **Use tag syntax as is recommended**
     * **Use same version as it is in `package.json` file**
