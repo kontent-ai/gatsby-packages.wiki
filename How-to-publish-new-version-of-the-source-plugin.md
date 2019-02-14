@@ -10,3 +10,5 @@ To publish the new version of gatsby-source-kentico-cloud npm package follow the
     * **Use tag syntax as is recommended**
     * **Use same version as it is in `package.json` file**
 4. _After the successful release a new Travis build is performed and since the last commit is tagged - new version is published automatically_
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/gatsby-source-kentico-cloud/wiki/How-to-publish-new-version-of-the-source-plugin?pixel)
