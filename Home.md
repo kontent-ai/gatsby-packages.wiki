@@ -9,7 +9,7 @@ Welcome to the gatsby-source-kontent wiki!
 * [Kentico Kontent blog](https://kontent.ai/blog)
 
 ## Documentation
-* [Kentico Cloud Docs](https://docs.kontent.ai/)
+* [Kentico Kontent Docs](https://docs.kontent.ai/)
 * [API Reference](https://docs.kontent.ai/reference)
 
 ## Product roadmap
