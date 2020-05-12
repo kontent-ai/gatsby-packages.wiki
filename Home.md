@@ -13,6 +13,6 @@ Welcome to the gatsby-source-kontent wiki!
 * [API Reference](https://docs.kontent.ai/reference)
 
 ## Product roadmap
-* [Kentico Kontent Roadmap](https://portal.productboard.com/kenticocloud/1-kentico-kontent-roadmap)
+* [Kentico Kontent Roadmap](https://portal.productboard.com/kontent/1-kentico-kontent-roadmap)
 
 ![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/gatsby-source-kontent/wiki/Home?pixel)
